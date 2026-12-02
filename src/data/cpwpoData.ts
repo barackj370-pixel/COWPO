@@ -100,51 +100,75 @@ export const LEADERSHIP_POSITIONS: LeadershipMember[] = [
 export const INITIAL_GALLERY: GalleryPhoto[] = [
   {
     id: "g1",
-    title: "Cross-Border Peace Dialogue Forum",
-    category: "Peacebuilding",
-    url: "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=800&q=80",
-    description: "Community elders and women leaders meeting in Kacheliba to discuss peaceful grazing and coexistence.",
-    date: "October 2025"
+    title: "Climate-Smart Kitchen Gardens & Banana Farming",
+    category: "Livelihoods",
+    url: "/assets/aistudio/IMG-20261129-WA0019_4260cffc.jpg",
+    description: "CPWPO members practicing climate-resilient agriculture and fruit tree farming in Kacheliba, West Pokot.",
+    date: "November 2025"
   },
   {
     id: "g2",
-    title: "Women's Economic Empowerment & Beekeeping Training",
+    title: "Sustainable Vegetable Nursery & Raised Beds",
     category: "Livelihoods",
-    url: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80",
-    description: "CPWPO members participating in climate-smart beekeeping and micro-enterprise skills workshop.",
-    date: "August 2025"
+    url: "/assets/aistudio/IMG-20261129-WA0021_f75c0b8f.jpg",
+    description: "Community vegetable nurseries supporting household nutrition and food security.",
+    date: "November 2025"
   },
   {
     id: "g3",
-    title: "Anti-FGM & Girl Child Protection Outreach",
-    category: "Women Empowerment",
-    url: "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80",
-    description: "Awareness session with mothers and girls on safeguarding rights and education retention.",
+    title: "Pastoralist Livestock Keeping & Grazing Resilience",
+    category: "Livelihoods",
+    url: "/assets/aistudio/IMG-20261129-WA0014_a76ddbaf.jpg",
+    description: "Goat and sheep farming initiatives supporting pastoralist household economic stability.",
     date: "November 2025"
   },
   {
     id: "g4",
-    title: "General Assembly & Community Meeting",
-    category: "Community Meetings",
-    url: "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=80",
-    description: "Members gathered at the Kacheliba headquarters for annual planning and governance review.",
-    date: "January 2026"
+    title: "CPWPO Women Leaders & Members Gathering",
+    category: "Women Empowerment",
+    url: "/assets/aistudio/IMG-20261129-WA0006_d78a1b12.jpg",
+    description: "Women leaders and community members gathered outside traditional manyattas in West Pokot County.",
+    date: "November 2025"
   },
   {
     id: "g5",
-    title: "Education Support & Back-to-School Campaign",
-    category: "Education",
-    url: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=80",
-    description: "Distributing learning materials and encouraging school retention for vulnerable children.",
-    date: "September 2025"
+    title: "Community Peace Dialogue & Traditional Leadership",
+    category: "Peacebuilding",
+    url: "/assets/aistudio/IMG-20261129-WA0012_249c726c.jpg",
+    description: "Elders and women peace champions coordinating dialogue and peaceful coexistence.",
+    date: "November 2025"
   },
   {
     id: "g6",
-    title: "Pastoralist Women Climate Resilience Discussion",
-    category: "Peacebuilding",
-    url: "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=80",
-    description: "Women leaders discussing water access and drought adaptation strategies in Alale ward.",
-    date: "December 2025"
+    title: "Traditional Manyatta Architecture & Homesteads",
+    category: "Community Meetings",
+    url: "/assets/aistudio/IMG-20261129-WA0009_1991118e.jpg",
+    description: "Authentic pastoralist homesteads in Kacheliba operational area.",
+    date: "November 2025"
+  },
+  {
+    id: "g7",
+    title: "Climate Resilience Food Security Demonstration Plot",
+    category: "Livelihoods",
+    url: "/assets/aistudio/IMG-20261129-WA0017_e322f374.jpg",
+    description: "Showcasing drought-tolerant crops and sustainable water conservation methods.",
+    date: "November 2025"
+  },
+  {
+    id: "g8",
+    title: "Grassroots General Assembly & Mobilization",
+    category: "Community Meetings",
+    url: "/assets/aistudio/IMG-20261129-WA0000_f814ee65.jpg",
+    description: "Members gathered for community sensitization, safeguarding, and project planning.",
+    date: "November 2025"
+  },
+  {
+    id: "g9",
+    title: "Livestock Grazing Under Acacia Woodlands",
+    category: "Livelihoods",
+    url: "/assets/aistudio/IMG-20261129-WA0020_215124db.jpg",
+    description: "Preserving rangeland biodiversity and supporting pastoralist livelihoods in West Pokot.",
+    date: "November 2025"
   }
 ];
 
