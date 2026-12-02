@@ -6,7 +6,6 @@ import { GovernanceSection } from './components/GovernanceSection';
 import { ProgramsSection } from './components/ProgramsSection';
 import { ImpactSection } from './components/ImpactSection';
 import { GallerySection } from './components/GallerySection';
-import { DocumentsSection } from './components/DocumentsSection';
 import { DonatePartnerSection } from './components/DonatePartnerSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
@@ -79,9 +78,6 @@ export default function App() {
 
       {/* Photo Gallery */}
       <GallerySection />
-
-      {/* Official Documents */}
-      <DocumentsSection onOpenDocModal={handleOpenDocModal} />
 
       {/* Partner & Donate Portal */}
       <DonatePartnerSection />

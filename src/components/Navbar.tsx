@@ -23,7 +23,6 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'programs', label: 'Core Programs' },
     { id: 'impact', label: 'Impact & Stories' },
     { id: 'gallery', label: 'Photo Gallery' },
-    { id: 'documents', label: 'Official Documents' },
     { id: 'contact', label: 'Contact Us' },
   ];
 
@@ -40,35 +39,20 @@ export const Navbar: React.FC<NavbarProps> = ({
     <header className="sticky top-0 z-40 bg-white shadow-md">
       {/* Top Banner Contact Information */}
       <div className="bg-stone-100 text-stone-700 border-b border-stone-200 text-xs py-2 px-4">
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-          <div className="flex flex-wrap items-center gap-4">
+        <div className="max-w-7xl mx-auto flex justify-center sm:justify-start items-center">
+          <div className="flex flex-wrap items-center gap-6">
             <span className="flex items-center gap-1.5">
-              <MapPin className="w-3.5 h-3.5 text-amber-400" />
+              <MapPin className="w-3.5 h-3.5 text-amber-600" />
               Kacheliba, West Pokot County, Kenya
             </span>
             <span className="flex items-center gap-1.5">
-              <Phone className="w-3.5 h-3.5 text-amber-400" />
+              <Phone className="w-3.5 h-3.5 text-amber-600" />
               0706 414853 / 0704 166250
             </span>
             <span className="hidden md:flex items-center gap-1.5">
-              <Mail className="w-3.5 h-3.5 text-amber-400" />
+              <Mail className="w-3.5 h-3.5 text-amber-600" />
               communitypastrolistwomen@gmail.com
             </span>
-          </div>
-          <div className="flex items-center gap-3">
-            <span className="text-emerald-800 font-bold">Est. 2022 • CBO</span>
-            <button
-              onClick={() =>
-                onOpenDocModal(
-                  'CPWPO Organization Profile',
-                  '/public/assets/aistudio/CPWPO_Organization_Profile_with_Logo_fb3f0958.pdf',
-                  'Official organizational profile including vision, mission, core areas of work, governance, and funding priorities.'
-                )
-              }
-              className="text-xs bg-emerald-800 hover:bg-emerald-700 text-white px-2.5 py-1 rounded-lg transition-colors inline-flex items-center gap-1 shadow-sm"
-            >
-              <FileText className="w-3 h-3 text-amber-300" /> Profile PDF
-            </button>
           </div>
         </div>
       </div>
