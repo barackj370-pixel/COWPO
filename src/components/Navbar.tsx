@@ -39,7 +39,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   return (
     <header className="sticky top-0 z-40 bg-white shadow-md">
       {/* Top Banner Contact Information */}
-      <div className="bg-emerald-900 text-emerald-100 text-xs py-2 px-4">
+      <div className="bg-stone-100 text-stone-700 border-b border-stone-200 text-xs py-2 px-4">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
           <div className="flex flex-wrap items-center gap-4">
             <span className="flex items-center gap-1.5">
@@ -56,7 +56,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             </span>
           </div>
           <div className="flex items-center gap-3">
-            <span className="text-amber-300 font-medium">Est. 2022 • CBO</span>
+            <span className="text-emerald-800 font-bold">Est. 2022 • CBO</span>
             <button
               onClick={() =>
                 onOpenDocModal(
@@ -65,9 +65,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                   'Official organizational profile including vision, mission, core areas of work, governance, and funding priorities.'
                 )
               }
-              className="text-xs bg-emerald-800 hover:bg-emerald-700 text-amber-300 px-2.5 py-1 rounded transition-colors inline-flex items-center gap-1"
+              className="text-xs bg-emerald-800 hover:bg-emerald-700 text-white px-2.5 py-1 rounded-lg transition-colors inline-flex items-center gap-1 shadow-sm"
             >
-              <FileText className="w-3 h-3" /> Profile PDF
+              <FileText className="w-3 h-3 text-amber-300" /> Profile PDF
             </button>
           </div>
         </div>

@@ -249,7 +249,7 @@ export const DonatePartnerSection: React.FC<DonatePartnerSectionProps> = ({ isOp
   }
 
   return (
-    <section id="donate" className="py-20 bg-stone-100">
+    <section id="donate" className="py-20 bg-white">
       {content}
     </section>
   );
