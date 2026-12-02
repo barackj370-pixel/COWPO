@@ -1,0 +1,7 @@
+{
+  "name": "Community Pastoralist Women for Peace Organization (CPWPO)",
+  "description": "Official website for CPWPO based in Kacheliba, West Pokot County, Kenya. Peace, Empowerment, and Better Livelihoods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
