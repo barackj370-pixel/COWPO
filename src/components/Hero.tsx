@@ -1,11 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import { Shield, Heart, FileText, ChevronRight, MapPin, Users, Award, CheckCircle, ChevronLeft } from 'lucide-react';
+import { Shield, Heart, ChevronRight, MapPin, Users, Award, CheckCircle, ChevronLeft } from 'lucide-react';
 import { CPWPO_INFO } from '../data/cpwpoData';
 
 interface HeroProps {
   onOpenDonate: () => void;
   onExplorePrograms: () => void;
-  onOpenDocModal: (title: string, path: string, desc: string) => void;
 }
 
 const carouselImages = [
@@ -26,7 +25,6 @@ const carouselImages = [
 export const Hero: React.FC<HeroProps> = ({
   onOpenDonate,
   onExplorePrograms,
-  onOpenDocModal,
 }) => {
   const [currentSlide, setCurrentSlide] = useState(0);
 
@@ -139,36 +137,6 @@ export const Hero: React.FC<HeroProps> = ({
                 <ChevronRight className="w-5 h-5 text-amber-300" />
               </button>
             </div>
-
-            {/* Quick Document Access Pills */}
-            <div className="pt-4 flex flex-wrap items-center gap-3 text-xs text-stone-600">
-              <span className="font-bold text-stone-900">Official Documents:</span>
-              <button
-                onClick={() =>
-                  onOpenDocModal(
-                    'CPWPO Organization Profile',
-                    '/public/assets/aistudio/CPWPO_Organization_Profile_with_Logo_fb3f0958.pdf',
-                    'Comprehensive organizational profile detailing our mission, vision, core departments, experience, and partnership priorities.'
-                  )
-                }
-                className="underline hover:text-emerald-800 transition-colors inline-flex items-center gap-1 font-medium"
-              >
-                <FileText className="w-3.5 h-3.5 text-emerald-800" /> Organization Profile PDF
-              </button>
-              <span>•</span>
-              <button
-                onClick={() =>
-                  onOpenDocModal(
-                    'Proposed Organizational Structure',
-                    '/public/assets/aistudio/CPWPO_Organizational_Structure_c6c4fa64.pdf',
-                    'Governance organogram, management structure, departmental responsibilities, and leadership positions.'
-                  )
-                }
-                className="underline hover:text-emerald-800 transition-colors inline-flex items-center gap-1 font-medium"
-              >
-                <FileText className="w-3.5 h-3.5 text-emerald-800" /> Organizational Structure PDF
-              </button>
-            </div>
           </div>
 
           {/* Right Column: Key Stats Card */}
@@ -177,7 +145,7 @@ export const Hero: React.FC<HeroProps> = ({
               <div className="flex items-center justify-between border-b border-stone-200 pb-4">
                 <div>
                   <h3 className="text-xl font-bold text-stone-900">CPWPO at a Glance</h3>
-                  <p className="text-xs text-stone-500">Established 2022 • West Pokot County</p>
+                  <p className="text-xs text-stone-500">Kacheliba, West Pokot County</p>
                 </div>
                 <div className="w-12 h-12 rounded-2xl bg-amber-100 flex items-center justify-center text-amber-700 border border-amber-200">
                   <Award className="w-6 h-6" />

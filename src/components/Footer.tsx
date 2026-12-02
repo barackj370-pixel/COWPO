@@ -1,16 +1,13 @@
 import React from 'react';
-import { Shield, Heart, FileText, MapPin, Phone, Mail } from 'lucide-react';
-import { CPWPO_INFO } from '../data/cpwpoData';
+import { Shield, Heart, MapPin, Phone, Mail } from 'lucide-react';
 
 interface FooterProps {
   onOpenDonate: () => void;
-  onOpenDocModal: (title: string, path: string, desc: string) => void;
   setActiveSection: (section: string) => void;
 }
 
 export const Footer: React.FC<FooterProps> = ({
   onOpenDonate,
-  onOpenDocModal,
   setActiveSection,
 }) => {
   const handleNavClick = (id: string) => {
@@ -24,7 +21,7 @@ export const Footer: React.FC<FooterProps> = ({
   return (
     <footer className="bg-emerald-950 text-emerald-100 pt-16 pb-12 border-t border-emerald-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 pb-16 border-b border-emerald-900">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 pb-16 border-b border-emerald-900">
           {/* Col 1: Brand */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
@@ -41,7 +38,7 @@ export const Footer: React.FC<FooterProps> = ({
               </div>
             </div>
             <p className="text-emerald-200 text-xs sm:text-sm leading-relaxed">
-              Community Pastoralist Women for Peace Organization (CPWPO) is a CBO based in Kacheliba, West Pokot County, Kenya, empowering pastoralist women and communities since 2022.
+              Community Pastoralist Women for Peace Organization (CPWPO) is a CBO based in Kacheliba, West Pokot County, Kenya, empowering pastoralist women and communities.
             </p>
           </div>
 
@@ -74,46 +71,6 @@ export const Footer: React.FC<FooterProps> = ({
                   Community Photo Gallery
                 </button>
               </li>
-            </ul>
-          </div>
-
-          {/* Col 3: Official Documents */}
-          <div className="space-y-4">
-            <h4 className="text-sm font-extrabold text-amber-300 uppercase tracking-wider">Official Documents</h4>
-            <ul className="space-y-2.5 text-xs sm:text-sm">
-              <li>
-                <button
-                  onClick={() =>
-                    onOpenDocModal(
-                      'CPWPO Organization Profile',
-                      '/public/assets/aistudio/CPWPO_Organization_Profile_with_Logo_fb3f0958.pdf',
-                      'Official organization profile including vision, mission, core areas of work, governance, and funding priorities.'
-                    )
-                  }
-                  className="hover:text-amber-300 transition-colors inline-flex items-center gap-1.5 text-left"
-                >
-                  <FileText className="w-3.5 h-3.5 text-amber-400 shrink-0" /> Organization Profile PDF
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() =>
-                    onOpenDocModal(
-                      'Proposed Organizational Structure',
-                      '/public/assets/aistudio/CPWPO_Organizational_Structure_c6c4fa64.pdf',
-                      'Governance organogram, management structure, departmental responsibilities, and leadership positions.'
-                    )
-                  }
-                  className="hover:text-amber-300 transition-colors inline-flex items-center gap-1.5 text-left"
-                >
-                  <FileText className="w-3.5 h-3.5 text-amber-400 shrink-0" /> Organizational Structure PDF
-                </button>
-              </li>
-              <li>
-                <button onClick={() => handleNavClick('documents')} className="hover:text-amber-300 transition-colors">
-                  Download All Resources
-                </button>
-              </li>
               <li>
                 <button onClick={onOpenDonate} className="text-amber-300 font-semibold hover:underline inline-flex items-center gap-1 pt-1">
                   <Heart className="w-3.5 h-3.5 fill-amber-300" /> Partner / Donate Portal
@@ -122,7 +79,7 @@ export const Footer: React.FC<FooterProps> = ({
             </ul>
           </div>
 
-          {/* Col 4: Contact Secretariat */}
+          {/* Col 3: Contact Secretariat */}
           <div className="space-y-4">
             <h4 className="text-sm font-extrabold text-amber-300 uppercase tracking-wider">Secretariat Contact</h4>
             <div className="space-y-3 text-xs sm:text-sm text-emerald-200">

@@ -1,16 +1,14 @@
 import React, { useState } from 'react';
-import { Shield, Menu, X, Phone, Mail, MapPin, Heart, ChevronRight, FileText } from 'lucide-react';
+import { Shield, Menu, X, Phone, Mail, MapPin, Heart, ChevronRight } from 'lucide-react';
 
 interface NavbarProps {
   onOpenDonate: () => void;
-  onOpenDocModal: (title: string, path: string, desc: string) => void;
   activeSection: string;
   setActiveSection: (section: string) => void;
 }
 
 export const Navbar: React.FC<NavbarProps> = ({
   onOpenDonate,
-  onOpenDocModal,
   activeSection,
   setActiveSection,
 }) => {

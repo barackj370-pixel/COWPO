@@ -1,11 +1,7 @@
 import React from 'react';
-import { Shield, Users, Award, FileText, CheckCircle, ChevronDown } from 'lucide-react';
+import { Shield, Users, Award, CheckCircle, ChevronDown } from 'lucide-react';
 
-interface GovernanceSectionProps {
-  onOpenDocModal: (title: string, path: string, desc: string) => void;
-}
-
-export const GovernanceSection: React.FC<GovernanceSectionProps> = ({ onOpenDocModal }) => {
+export const GovernanceSection: React.FC = () => {
   return (
     <section id="governance" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -104,24 +100,6 @@ export const GovernanceSection: React.FC<GovernanceSectionProps> = ({ onOpenDocM
                 <p className="text-xs text-stone-600 mt-1">Community-level coordination in Kacheliba, Alale and approved operational areas</p>
               </div>
             </div>
-          </div>
-
-          <div className="mt-10 pt-8 border-t border-stone-200 flex flex-wrap justify-between items-center gap-4">
-            <div className="text-xs text-stone-500">
-              Approved structure supporting transparent decision-making, effective project delivery, and donor accountability.
-            </div>
-            <button
-              onClick={() =>
-                onOpenDocModal(
-                  'Proposed Organizational Structure',
-                  '/public/assets/aistudio/CPWPO_Organizational_Structure_c6c4fa64.pdf',
-                  'Full organizational structure document including governance positions, department mandates, and approval sign-off.'
-                )
-              }
-              className="px-5 py-2.5 bg-emerald-800 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl transition-colors inline-flex items-center gap-2 shadow"
-            >
-              <FileText className="w-4 h-4" /> View Full Structure PDF
-            </button>
           </div>
         </div>
       </div>

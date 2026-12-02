@@ -1,12 +1,8 @@
 import React from 'react';
-import { Award, Shield, Heart, Users, CheckCircle, Sparkles, FileText } from 'lucide-react';
+import { Award, Shield, Heart, Users, CheckCircle, Sparkles } from 'lucide-react';
 import { CPWPO_INFO } from '../data/cpwpoData';
 
-interface ImpactSectionProps {
-  onOpenDocModal: (title: string, path: string, desc: string) => void;
-}
-
-export const ImpactSection: React.FC<ImpactSectionProps> = ({ onOpenDocModal }) => {
+export const ImpactSection: React.FC = () => {
   return (
     <section id="impact" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -20,7 +16,7 @@ export const ImpactSection: React.FC<ImpactSectionProps> = ({ onOpenDocModal }) 
             Measurable Results & Grassroots Safeguarding
           </h2>
           <p className="text-stone-600 text-base sm:text-lg">
-            Since established in 2022, CPWPO has been at the forefront of community protection, women empowerment, and peaceful coexistence in West Pokot County.
+            Since established, CPWPO has been at the forefront of community protection, women empowerment, and peaceful coexistence in West Pokot County.
           </p>
         </div>
 
@@ -84,21 +80,6 @@ export const ImpactSection: React.FC<ImpactSectionProps> = ({ onOpenDocModal }) 
             <p className="text-emerald-100 text-base leading-relaxed">
               CPWPO has successfully championed and supported community declarations against Female Genital Mutilation (FGM) in locations where members operate. Signed declarations and meeting records are maintained with appropriate confidentiality and verified for donor and partner transparency.
             </p>
-
-            <div className="flex flex-wrap gap-4 pt-2">
-              <button
-                onClick={() =>
-                  onOpenDocModal(
-                    'CPWPO Organization Profile & Safeguarding',
-                    '/public/assets/aistudio/CPWPO_Organization_Profile_with_Logo_fb3f0958.pdf',
-                    'Detailed record of CPWPO safeguarding policies, anti-FGM community declarations, and member activities.'
-                  )
-                }
-                className="px-6 py-3 bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm rounded-xl transition-colors inline-flex items-center gap-2 shadow"
-              >
-                <FileText className="w-4 h-4" /> Review Profile & Impact Summary
-              </button>
-            </div>
           </div>
         </div>
       </div>

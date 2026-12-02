@@ -1,12 +1,8 @@
 import React from 'react';
-import { Shield, Target, Eye, MapPin, Users, Award, CheckCircle, FileText } from 'lucide-react';
+import { Shield, Target, Eye, MapPin, Users, Award, CheckCircle } from 'lucide-react';
 import { CPWPO_INFO } from '../data/cpwpoData';
 
-interface AboutSectionProps {
-  onOpenDocModal: (title: string, path: string, desc: string) => void;
-}
-
-export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenDocModal }) => {
+export const AboutSection: React.FC = () => {
   return (
     <section id="about" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -20,7 +16,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenDocModal }) =>
             Rooted in Kacheliba, Championing Peace & Livelihoods
           </h2>
           <p className="text-stone-600 text-base sm:text-lg">
-            Community Pastoralist Women for Peace Organization (CPWPO) is a community-based organization established in 2022 to uplift pastoralist women and vulnerable groups in West Pokot County, Kenya.
+            Community Pastoralist Women for Peace Organization (CPWPO) is a community-based organization established to uplift pastoralist women and vulnerable groups in West Pokot County, Kenya.
           </p>
         </div>
 
@@ -88,36 +84,21 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenDocModal }) =>
             </div>
           </div>
 
-          <div className="lg:col-span-5 bg-emerald-900 rounded-2xl p-6 text-white space-y-6 shadow-inner">
-            <h4 className="text-xl font-bold text-amber-300">Official Profile Verification</h4>
-            <p className="text-sm text-emerald-100 leading-relaxed">
-              All governance structures, member registers, financial records, and operational policies are documented and available for prospective partners, foundations, and donors.
+          <div className="lg:col-span-5 bg-stone-900 rounded-3xl p-8 text-white space-y-6 shadow-xl border border-stone-800">
+            <h4 className="text-xl font-bold text-amber-400">Governance & Accountability</h4>
+            <p className="text-sm text-stone-300 leading-relaxed">
+              CPWPO is governed by its members through a General Assembly and Executive Committee, maintaining transparent financial records, active membership registers, and safeguarding procedures.
             </p>
-            <div className="space-y-3 pt-2">
-              <button
-                onClick={() =>
-                  onOpenDocModal(
-                    'CPWPO Organization Profile',
-                    '/public/assets/aistudio/CPWPO_Organization_Profile_with_Logo_fb3f0958.pdf',
-                    'Full organizational profile including vision, mission, core areas of work, governance, and funding priorities.'
-                  )
-                }
-                className="w-full py-3 bg-emerald-800 hover:bg-emerald-700 text-amber-300 font-semibold rounded-xl border border-emerald-700 flex items-center justify-center gap-2 transition-colors shadow"
-              >
-                <FileText className="w-4 h-4" /> View Organization Profile PDF
-              </button>
-              <button
-                onClick={() =>
-                  onOpenDocModal(
-                    'Proposed Organizational Structure',
-                    '/public/assets/aistudio/CPWPO_Organizational_Structure_c6c4fa64.pdf',
-                    'Governance organogram, management structure, departmental responsibilities, and leadership positions.'
-                  )
-                }
-                className="w-full py-3 bg-amber-600 hover:bg-amber-500 text-white font-semibold rounded-xl flex items-center justify-center gap-2 transition-colors shadow"
-              >
-                <FileText className="w-4 h-4" /> View Organizational Structure PDF
-              </button>
+            <div className="pt-2 border-t border-stone-800 space-y-2 text-xs text-stone-300">
+              <div className="flex items-center gap-2">
+                <CheckCircle className="w-4 h-4 text-emerald-400" /> General Assembly & Executive Committee
+              </div>
+              <div className="flex items-center gap-2">
+                <CheckCircle className="w-4 h-4 text-emerald-400" /> Active Membership Register (200 Members)
+              </div>
+              <div className="flex items-center gap-2">
+                <CheckCircle className="w-4 h-4 text-emerald-400" /> Community Peace Committees in Kacheliba & Alale
+              </div>
             </div>
           </div>
         </div>

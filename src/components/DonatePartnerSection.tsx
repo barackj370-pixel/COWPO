@@ -103,23 +103,41 @@ export const DonatePartnerSection: React.FC<DonatePartnerSectionProps> = ({ isOp
           <div className="absolute top-0 right-0 w-48 h-48 bg-emerald-900/30 rounded-bl-full pointer-events-none" />
 
           {submitted ? (
-            <div className="text-center py-12 space-y-6">
-              <div className="w-20 h-20 bg-amber-500 text-white rounded-full flex items-center justify-center mx-auto shadow-xl">
-                <CheckCircle className="w-10 h-10" />
+            <div className="text-center py-10 space-y-6">
+              <div className="w-16 h-16 bg-amber-500 text-white rounded-full flex items-center justify-center mx-auto shadow-xl">
+                <CheckCircle className="w-8 h-8" />
               </div>
-              <h3 className="text-2xl font-black text-white">Thank You for Your Support!</h3>
+              <h3 className="text-2xl font-black text-white">Pledge Recorded Successfully!</h3>
               <p className="text-emerald-100 text-sm leading-relaxed">
-                Your partnership inquiry and pledge have been received by the CPWPO Secretariat. Our team (Susan Alukulem & Lomeri Poghisio) will reach out to you shortly with official documentation and transfer details.
+                Your partnership inquiry and pledge have been logged. You can instantly notify the CPWPO Secretariat (Susan Alukulem) via Email or WhatsApp below:
               </p>
-              <button
-                onClick={() => {
-                  setSubmitted(false);
-                  if (onCloseModal) onCloseModal();
-                }}
-                className="px-8 py-3 bg-amber-600 hover:bg-amber-500 text-white font-bold rounded-xl text-sm transition-colors shadow"
-              >
-                Close & Return
-              </button>
+              <div className="flex flex-col sm:flex-row justify-center gap-3 pt-2">
+                <a
+                  href={`mailto:communitypastrolistwomen@gmail.com?subject=Donation%20Pledge%20-${encodeURIComponent(donorName)}&body=Partner%20Type:%20${encodeURIComponent(partnerType)}%0AAmount:%20KES%20${encodeURIComponent(amount || customAmount)}%0AName:%20${encodeURIComponent(donorName)}%0AContact:%20${encodeURIComponent(donorEmail)}`}
+                  className="px-5 py-3 bg-emerald-800 hover:bg-emerald-700 text-amber-300 font-bold rounded-xl text-xs transition-colors shadow inline-flex items-center justify-center gap-2"
+                >
+                  ✉️ Send Details via Email
+                </a>
+                <a
+                  href={`https://wa.me/254706414853?text=Hello%20CPWPO,%20I%20pledged%20KES%20${encodeURIComponent(amount || customAmount)}.%20Name:%20${encodeURIComponent(donorName)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-5 py-3 bg-emerald-700 hover:bg-emerald-600 text-white font-bold rounded-xl text-xs transition-colors shadow inline-flex items-center justify-center gap-2"
+                >
+                  💬 Send via WhatsApp
+                </a>
+              </div>
+              <div>
+                <button
+                  onClick={() => {
+                    setSubmitted(false);
+                    if (onCloseModal) onCloseModal();
+                  }}
+                  className="px-8 py-2.5 bg-stone-700 hover:bg-stone-600 text-stone-200 font-medium rounded-xl text-xs transition-colors"
+                >
+                  Close & Return
+                </button>
+              </div>
             </div>
           ) : (
             <form onSubmit={handlePledgeSubmit} className="space-y-6">
