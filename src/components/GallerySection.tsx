@@ -15,7 +15,7 @@ export const GallerySection: React.FC = () => {
   const [newUrl, setNewUrl] = useState('');
   const [newDesc, setNewDesc] = useState('');
 
-  const categories = ['All', 'Peacebuilding', 'Livelihoods', 'Women Empowerment', 'Community Meetings', 'Education'];
+  const categories = ['All', 'Peacebuilding', 'Livelihoods', 'Climate Change', 'Women Empowerment', 'Community Meetings', 'Education'];
 
   const filteredPhotos = selectedCategory === 'All'
     ? photos
@@ -61,7 +61,7 @@ export const GallerySection: React.FC = () => {
               Moments of Peace, Resilience & Action
             </h2>
             <p className="text-stone-600 text-base">
-              Explore photographs capturing our grassroots peace meetings, women's beekeeping and livelihoods, anti-FGM awareness, and community assemblies in West Pokot.
+              Explore photographs capturing our grassroots peace meetings, women's beekeeping and livelihoods, anti-FGM awareness, climate change adaptation, and community assemblies in West Pokot.
             </p>
           </div>
 
@@ -210,6 +210,7 @@ export const GallerySection: React.FC = () => {
                 >
                   <option value="Peacebuilding">Peacebuilding</option>
                   <option value="Livelihoods">Livelihoods</option>
+                  <option value="Climate Change">Climate Change</option>
                   <option value="Women Empowerment">Women Empowerment</option>
                   <option value="Community Meetings">Community Meetings</option>
                   <option value="Education">Education</option>

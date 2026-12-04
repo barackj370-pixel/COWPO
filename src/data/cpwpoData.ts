@@ -28,8 +28,8 @@ export const CPWPO_INFO = {
 export const CPWPO_PROGRAMS: Program[] = [
   {
     id: "peacebuilding",
-    title: "Peacebuilding and Cross-Border Dialogue",
-    description: "Promoting sustainable reconciliation, cross-border dialogue, and conflict prevention among pastoralist communities.",
+    title: "1. Women-Led Peacebuilding & Conflict Resolution",
+    description: "Promoting cross-border peace dialogues, training women peace ambassadors, strengthening community mediation, and preventing conflict.",
     iconName: "Shield",
     objectives: [
       "Promote cross-border dialogue, reconciliation and peaceful coexistence.",
@@ -39,52 +39,112 @@ export const CPWPO_PROGRAMS: Program[] = [
     achievements: "Facilitated multiple inter-community peace dialogues in Kacheliba and Alale border zones."
   },
   {
-    id: "protection",
-    title: "Women and Child Protection",
-    description: "Safeguarding women and girls from FGM, gender-based violence (GBV), early marriage, and strengthening safe referral pathways.",
-    iconName: "Heart",
-    objectives: [
-      "Promote prevention of FGM, gender-based violence and early/forced marriage.",
-      "Strengthen community awareness, safe referrals and child safeguarding mechanisms.",
-      "Support dignity, safety and access to support services for vulnerable individuals."
-    ],
-    achievements: "Successfully supported the rescue of 7 girls from FGM-related risk and initiated anti-FGM community declarations."
-  },
-  {
     id: "livelihoods",
-    title: "Sustainable Livelihoods & Climate Resilience",
-    description: "Empowering pastoralist households through resilient livestock farming, beekeeping, water access, and women's economic enterprise.",
+    title: "2. Women's Economic Empowerment & Livelihoods",
+    description: "Supporting goat and sheep rearing, beekeeping, poultry, women-owned microbusinesses, village savings groups, and financial literacy.",
     iconName: "TrendingUp",
     objectives: [
-      "Promote livestock keeping, goat and sheep farming, and modern beekeeping.",
-      "Support climate-resilient livelihoods and household economic diversification.",
-      "Encourage women's savings groups, micro-enterprises and income-generating activities."
+      "Support goat and sheep rearing, beekeeping, poultry, and women-owned microbusinesses.",
+      "Promote village savings groups, entrepreneurship and financial literacy.",
+      "Support climate-resilient livelihoods and household economic diversification."
     ],
     achievements: "Established women's savings and beekeeping livelihood groups across operational areas."
   },
   {
-    id: "education",
-    title: "Education and Youth Empowerment",
-    description: "Championing school retention, support for vulnerable learners, and leadership skills development for youth and girls.",
-    iconName: "BookOpen",
+    id: "climate",
+    title: "3. Climate Change Adaptation & Environmental Resilience",
+    description: "Promoting climate-smart livelihoods, tree planting, environmental conservation, water harvesting, and sustainable pastoralism.",
+    iconName: "TrendingUp",
     objectives: [
-      "Promote school retention and raise awareness on the transformative value of education.",
-      "Support girls' education and vulnerable learners at risk of dropping out.",
-      "Encourage youth skills development, leadership and community participation."
+      "Promote climate-smart livelihoods, tree planting and environmental conservation.",
+      "Enhance water harvesting, drought preparedness and sustainable pastoralism.",
+      "Address rangeland degradation and build community resilience to extreme weather."
     ],
-    achievements: "Mentored youth groups and tracked vulnerable school learners in Kacheliba schools."
+    achievements: "Implemented solar water access and climate resilience training in drought-affected wards."
   },
   {
-    id: "governance",
-    title: "Finance, Administration & M&E",
-    description: "Ensuring transparent resource stewardship, rigorous activity monitoring, and accountability to members and partners.",
-    iconName: "Building2",
+    id: "education",
+    title: "4. Girls' Education & School Retention",
+    description: "Supporting vulnerable girls to remain in school through mentorship, community awareness, career guidance, and dropout prevention.",
+    iconName: "BookOpen",
     objectives: [
-      "Prepare transparent budgets and maintain accurate financial and administrative records.",
-      "Monitor community activities against approved workplans and impact indicators.",
-      "Prepare progress reports and document lessons learned for partners and donors."
+      "Support vulnerable girls to remain in school through mentorship and education support.",
+      "Raise community awareness on the transformative value of education.",
+      "Provide career guidance and action to prevent school dropout."
     ],
-    achievements: "Maintained robust financial records, membership registers, and regular General Assembly reporting."
+    achievements: "Tracked and mentored vulnerable school learners in Kacheliba and Alale schools."
+  },
+  {
+    id: "protection",
+    title: "5. Gender-Based Violence Prevention & Protection",
+    description: "Preventing FGM and early/forced marriage, raising rights awareness, and strengthening safe referrals for survivors.",
+    iconName: "Heart",
+    objectives: [
+      "Prevent FGM and early and forced marriage through community campaigns.",
+      "Raise awareness of women's and girls' rights and community protection.",
+      "Strengthen safe referrals for survivors and promote community-based protection."
+    ],
+    achievements: "Successfully supported the rescue of 7 girls from FGM risk and initiated anti-FGM community declarations."
+  },
+  {
+    id: "wash",
+    title: "6. Water, Sanitation & Hygiene (WASH)",
+    description: "Improving access to safe water through community water projects, storage tanks, and rainwater harvesting alongside hygiene education.",
+    iconName: "TrendingUp",
+    objectives: [
+      "Improve access to safe water through community water projects and storage tanks.",
+      "Promote rainwater harvesting in public institutions and households.",
+      "Provide sanitation and hygiene education to reduce waterborne health risks."
+    ],
+    achievements: "Coordinated emergency water access points and community hygiene education."
+  },
+  {
+    id: "food",
+    title: "7. Food Security & Nutrition",
+    description: "Promoting household food production, kitchen gardens, nutrition education, and support for vulnerable households affected by drought.",
+    iconName: "TrendingUp",
+    objectives: [
+      "Promote household food production and climate-smart kitchen gardens.",
+      "Provide nutrition education for mothers and caregivers.",
+      "Support vulnerable households affected by drought and food insecurity."
+    ],
+    achievements: "Established drought-tolerant demonstration plots and kitchen gardens."
+  },
+  {
+    id: "youth",
+    title: "8. Youth Empowerment & Leadership",
+    description: "Equipping young people with vocational and entrepreneurship skills, leadership opportunities, and youth peace ambassador roles.",
+    iconName: "BookOpen",
+    objectives: [
+      "Equip young people with vocational and entrepreneurship skills.",
+      "Create leadership opportunities and roles as youth peace ambassadors.",
+      "Engage youth in constructive community and sports peace activities."
+    ],
+    achievements: "Mentored youth groups and organized cross-border youth sports peace tournaments."
+  },
+  {
+    id: "vulnerable",
+    title: "9. Protection & Support for Vulnerable Families",
+    description: "Strengthening community support and referral services for vulnerable women and children, and psychosocial support.",
+    iconName: "Heart",
+    objectives: [
+      "Strengthen community support and referral services for vulnerable women and children.",
+      "Provide psychosocial support through appropriate partners.",
+      "Develop community rescue and support center facilities."
+    ],
+    achievements: "Established safe case referral pathways and community support networks."
+  },
+  {
+    id: "leadership",
+    title: "10. Women's Leadership, Advocacy & Governance",
+    description: "Strengthening women's participation in local decision-making, community rights awareness, advocacy skills, and representation.",
+    iconName: "Shield",
+    objectives: [
+      "Strengthen women's participation in local decision-making and governance.",
+      "Build community rights awareness and grassroots advocacy skills.",
+      "Ensure strong representation of women in peace and development structures."
+    ],
+    achievements: "Empowered 200+ registered members in governance and participatory leadership."
   }
 ];
 
@@ -98,6 +158,38 @@ export const LEADERSHIP_POSITIONS: LeadershipMember[] = [
 ];
 
 export const INITIAL_GALLERY: GalleryPhoto[] = [
+  {
+    id: "cc1",
+    title: "Severe Drought Impact: Children Searching for Water in Dry Riverbeds",
+    category: "Climate Change",
+    url: "/assets/aistudio/IMG-20261204-WA0000_39390392.jpg",
+    description: "Climate change induced drought forcing children and families to dig dry riverbeds for scarce water in West Pokot County.",
+    date: "December 2026"
+  },
+  {
+    id: "cc2",
+    title: "Climate Vulnerability: Livestock Shelter Affected by Extreme Weather",
+    category: "Climate Change",
+    url: "/assets/aistudio/IMG-20261204-WA0001_33450cf5.jpg",
+    description: "Severe weather impacts on pastoralist shelters and livestock, highlighting urgent need for climate adaptation.",
+    date: "December 2026"
+  },
+  {
+    id: "cc3",
+    title: "Community Solar Water Tower & Drought Resilience Project",
+    category: "Climate Change",
+    url: "/assets/aistudio/IMG-20261204-WA0002_63909fd2.jpg",
+    description: "CPWPO climate resilience water infrastructure providing reliable access for households and livestock.",
+    date: "December 2026"
+  },
+  {
+    id: "cc4",
+    title: "Rangeland Degradation & Climate Adaptation Challenges",
+    category: "Climate Change",
+    url: "/assets/aistudio/IMG-20261204-WA0003_fdbbbde9.jpg",
+    description: "Addressing environmental degradation and supporting sustainable pastoralist rangeland management.",
+    date: "December 2026"
+  },
   {
     id: "g1",
     title: "Climate-Smart Kitchen Gardens & Banana Farming",
@@ -136,38 +228,6 @@ export const INITIAL_GALLERY: GalleryPhoto[] = [
     category: "Peacebuilding",
     url: "/assets/aistudio/IMG-20261129-WA0012_249c726c.jpg",
     description: "Elders and women peace champions coordinating dialogue and peaceful coexistence.",
-    date: "November 2025"
-  },
-  {
-    id: "g6",
-    title: "Traditional Manyatta Architecture & Homesteads",
-    category: "Community Meetings",
-    url: "/assets/aistudio/IMG-20261129-WA0009_1991118e.jpg",
-    description: "Authentic pastoralist homesteads in Kacheliba operational area.",
-    date: "November 2025"
-  },
-  {
-    id: "g7",
-    title: "Climate Resilience Food Security Demonstration Plot",
-    category: "Livelihoods",
-    url: "/assets/aistudio/IMG-20261129-WA0017_e322f374.jpg",
-    description: "Showcasing drought-tolerant crops and sustainable water conservation methods.",
-    date: "November 2025"
-  },
-  {
-    id: "g8",
-    title: "Grassroots General Assembly & Mobilization",
-    category: "Community Meetings",
-    url: "/assets/aistudio/IMG-20261129-WA0000_f814ee65.jpg",
-    description: "Members gathered for community sensitization, safeguarding, and project planning.",
-    date: "November 2025"
-  },
-  {
-    id: "g9",
-    title: "Livestock Grazing Under Acacia Woodlands",
-    category: "Livelihoods",
-    url: "/assets/aistudio/IMG-20261129-WA0020_215124db.jpg",
-    description: "Preserving rangeland biodiversity and supporting pastoralist livelihoods in West Pokot.",
     date: "November 2025"
   }
 ];

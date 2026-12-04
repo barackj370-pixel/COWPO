@@ -18,7 +18,7 @@ export interface LeadershipMember {
 export interface GalleryPhoto {
   id: string;
   title: string;
-  category: 'Peacebuilding' | 'Livelihoods' | 'Women Empowerment' | 'Community Meetings' | 'Education';
+  category: 'Peacebuilding' | 'Livelihoods' | 'Women Empowerment' | 'Community Meetings' | 'Education' | 'Climate Change';
   url: string;
   description: string;
   date: string;
