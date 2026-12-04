@@ -11,7 +11,7 @@ export const GallerySection: React.FC = () => {
 
   // New photo form state
   const [newTitle, setNewTitle] = useState('');
-  const [newCategory, setNewCategory] = useState<'Peacebuilding' | 'Livelihoods' | 'Women Empowerment' | 'Community Meetings' | 'Education'>('Peacebuilding');
+  const [newCategory, setNewCategory] = useState<'Peacebuilding' | 'Livelihoods' | 'Climate Change' | 'Women Empowerment' | 'Community Meetings' | 'Education'>('Peacebuilding');
   const [newUrl, setNewUrl] = useState('');
   const [newDesc, setNewDesc] = useState('');
 
